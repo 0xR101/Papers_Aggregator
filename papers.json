@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-11-30T20:53:45.923137Z",
+  "generated_at": "2026-12-03T09:53:32.908712Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.04055v1",
+      "title": "Common decoherence sweet-spots in hole spin qubits with aligned quantization axes",
+      "authors": [
+        "Federico Poggiali",
+        "Marion Bassi",
+        "Cornelius Carlsson",
+        "Dario Denora",
+        "Lucas E. A. Stehouwer",
+        "Davide Costa",
+        "Davide Degli Esposti",
+        "Menno Veldhorst",
+        "Asser Elsayed",
+        "Giordano Scappucci"
+      ],
+      "abstract": "The strong spin-orbit interaction of holes enables fast and local qubit control, but also couples spin qubits to charge noise. Decoherence sweet spots can suppress dephasing by rendering qubits first-order insensitive to charge noise at specific magnetic field orientations. Extending this protection to qubit arrays, however, requires aligned quantization axes and a uniform response to electric fields, which can be disrupted by lattice distortions and electrostatic non-uniformity. Here we study the anisotropic coherence enhancement of two hole spin qubits in low-disorder Ge/SiGe heterostructures grown on a Ge wafer. The qubits, 200 nm apart and embedded in a quantum dot crossbar array, have matching $g$-tensors and retain well-aligned quantization axes for any considered magnetic-field orientation. By mapping the longitudinal spin-electric susceptibility, we identify common decoherence sweet spots and demonstrate that coherence enhancement requires the concurrent suppression of charge and hyperfine noise. Under these conditions and in the low-field regime, we measure an extended Hahn-echo coherence time of 396(5) $μ$s corresponding to a quality factor of 364. These demonstrations provide a basis for extending noise-protected operation from a minimal two-site array to larger spin-qubit devices.",
+      "date": "2026-12-02",
+      "abs_url": "https://arxiv.org/abs/2612.04055v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.04055v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ]
+    },
+    {
+      "id": "2612.01906v1",
+      "title": "Compact Models of Charge and Spin Qubits for Quantum Computing and Hybrid Quantum-Classical Microwave Circuit Simulations",
+      "authors": [
+        "Lorenzo Peri",
+        "Alberto Gomez-Saiz",
+        "M. Fernando Gonzalez-Zalba"
+      ],
+      "abstract": "Scalable solid-state quantum computation demands integration of quantum systems with digital and analog electronics. This needs to be achieved at deep-cryogenic temperatures ($\\leq$10 K) and within constrained power and noise budgets to protect the quantum information from decoherence. Leveraging quantum phenomena may help alleviate such challenges, enabling ultra-low-power hybrid quantum-classical microwave circuits for qubit control and readout. We present novel compact modeling of quantum systems that recasts the quantum dynamics into coupled differential equations compatible with the standard modified nodal analysis used by electrical circuit simulators, and present the implementation of qubit models in Verilog-A demonstrating accurate representation of coherent quantum phenomena. We further introduce quantum-state-resolved small-signal analyses, and use them to compare dispersive and resonant readout of a charge qubit, finding good agreement with the analytical theory of circuit quantum electrodynamics. Finally, we show that quantum coherence enhances the power output of a charge-qubit frequency tripler by more than two orders of magnitude, and identify the resonant mechanism responsible. This work paves the way for the use of standard EDA tools in the field of quantum technologies to simulate the behavior of pure quantum and quantum-classical hybrid circuits.",
+      "date": "2026-12-01",
+      "abs_url": "https://arxiv.org/abs/2612.01906v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01906v1.pdf",
+      "categories": [
+        "quant-ph"
+      ]
+    },
+    {
+      "id": "2612.01272v1",
+      "title": "Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addressability",
+      "authors": [
+        "Taewook Kim",
+        "Jonginn Yun",
+        "Dohun Kim"
+      ],
+      "abstract": "As micromagnet-assisted electric-dipole spin resonance (EDSR) is extended to larger silicon spin-qubit arrays, micromagnet geometry becomes increasingly important for balancing qubit performance and individual addressability. In this study, we optimize micromagnet geometries for a multiple quantum dot array to maximize the quality factor Q, defined as the product of the Rabi frequency and dephasing time, subject to addressability constraints. Using an evolutionary algorithm, two representative optimized geometries are identified: the first achieves a maximum Q of 10.4 and provides nearly position-insensitive performance across the array, with a tolerance area of 6800 nm^2 in which Q >= 10 is maintained. The other reaches a maximum Q of 370 near designated qubit positions at the expense of positional tolerance, with the Q >= 10 tolerance area reduced to 67 nm^2. These results suggest a possible approach for balancing performance and addressability in micromagnet-assisted EDSR and demonstrate the applicability of evolutionary algorithms to micromagnet geometry optimization.",
+      "date": "2026-12-01",
+      "abs_url": "https://arxiv.org/abs/2612.01272v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01272v1.pdf",
+      "categories": [
+        "quant-ph"
+      ]
+    },
     {
       "id": "2611.34812v1",
       "title": "Localization of an Individual Charge Fluctuator in a Si/SiGe Spin Qubit Device",
@@ -949,89 +1005,6 @@
       "pdf_url": "https://arxiv.org/pdf/2607.15333v2.pdf",
       "categories": [
         "cond-mat.mes-hall"
-      ]
-    },
-    {
-      "id": "2607.13121v1",
-      "title": "SiMOS quantum-dot spin qubits enabled by extreme-ultraviolet lithography",
-      "authors": [
-        "Thomas Van Caekenberghe",
-        "Paul Steinacker",
-        "Bart Raes",
-        "Sofie Beyne",
-        "Clement Godfrin",
-        "Jacques Van Damme",
-        "Sylvain Baudot",
-        "Arne Loenders",
-        "Gulzat Jaliel",
-        "Stefan Kubicek",
-        "Johan De Backer",
-        "Yannick Hermans",
-        "Sugandha Sharma",
-        "Shuchi Kaushik",
-        "Yuchao Jiang",
-        "Yosuke Shimura",
-        "Roger Loo",
-        "Vukan Levajac",
-        "Kristof Moors",
-        "George Simion",
-        "Florian K. Unseld",
-        "Ensar Vahapoglu",
-        "Ajit Dash",
-        "Tuomo Tanttu",
-        "Chris C. Escott",
-        "Chih Hwan Yang",
-        "Andre Saraiva",
-        "Arne Laucht",
-        "Wee Han Lim",
-        "Nard Dumoulin Stuyck",
-        "Massimo Mongillo",
-        "Danny Wan",
-        "Andrew S. Dzurak",
-        "Kristiaan De Greve"
-      ],
-      "abstract": "The realization of large-scale silicon quantum processors requires spin qubits compatible with advanced semiconductor manufacturing technologies, demanding lithographic processes that combine nanometer-scale precision with exceptional uniformity. Although the highest-performing silicon spin qubits demonstrated to date have relied on electron-beam (e-beam) lithography, its serial exposure process limits reproducibility studies and wafer-scale fabrication. Here, we demonstrate high-performance silicon metal-oxide-semiconductor (SiMOS) spin qubits fabricated using extreme-ultraviolet (EUV) lithography in a 300 mm semiconductor pilot line. We report wafer-scale quantum-dot uniformity metrics, including 100 % room-temperature gate-to-gate leakage yield and sub-nanometer control of critical gate dimensions. We characterize four double-dot systems realized in two triple-quantum-dot devices. Gate set tomography (GST) reveals consistently high fidelities across all four systems, with values up to 99.8 % for SPAM, 99.9 % for single-qubit gates, and 99.1 % for two-qubit gates. The devices exhibit highly reproducible exchange turn-on characteristics of 10-13 dec/V, indicating high fabrication uniformity enabled by EUV patterning. These results establish EUV lithography as a viable manufacturing technology for quantum processors based on high-fidelity SiMOS spin qubits.",
-      "date": "2026-07-14",
-      "abs_url": "https://arxiv.org/abs/2607.13121v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.13121v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.12565v1",
-      "title": "Fast measurement-based generation of large-scale Greenberger-Horne-Zeilinger state with atomic nuclear-spin qubits",
-      "authors": [
-        "Yan Lu",
-        "Xiao-Feng Shi"
-      ],
-      "abstract": "Large-scale Greenberger-Horne-Zeilinger~(GHZ) state is useful for quantum technologies but difficult to be prepared. Here, we propose fast measurement-based preparation of large-scale GHZ states by a four-qubit quantum phase gate with nuclear-spin qubits of alkaline-earth-like atoms, which is named as quantum ferromagnetic gate~(QFG) due to its analogy to the alignment of molecular magnetic moments in a classical magnet. A high-fidelity Rydberg-mediated QFG can be realized in a time of $6π/Ω_{\\text{m}}$ with $Ω_{\\text{m}}$ the maximal Rydberg Rabi frequency. From a product state of three data atom and one ancilla atom, a gluing circuit with one QFG, two single-qubit gates, and a projective measurement of the ancilla can generate a 3-qubit GHZ state, and repetition of this gluing circuit can lead to 9, 27, 81, 243, $\\cdots$-qubit GHZ states. Analyses based on currently available techniques show that a 243-qubit GHZ state is realizable, and more qubits can be entangled with higher detection fidelity.",
-      "date": "2026-07-14",
-      "abs_url": "https://arxiv.org/abs/2607.12565v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.12565v1.pdf",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.12002v1",
-      "title": "Remote Entanglement of Solid-State Spin Qubits Integrated in Broadband Waveguides",
-      "authors": [
-        "Christopher Waas",
-        "Timo Dolné",
-        "Hans K. C. Beukers",
-        "Alexander M. Stramma",
-        "Nina Codreanu",
-        "Noé Mathieu",
-        "Ronald Hanson"
-      ],
-      "abstract": "Solid-state spin-photon interfaces promise to scale quantum networks through on-chip photonic integration and multiplexed entanglement generation. To date, remote entanglement between integrated emitters has been realized only in cavity-enhanced systems, where fabrication yield and spectral matching remain major obstacles. Here we demonstrate heralded remote entanglement between diamond tin-vacancy spin qubits embedded in separate on-chip waveguides. Combining intrinsically efficient photon emission with a broadband waveguide architecture provides high device yield and obviates the need for spectral matching to cavity modes. We realize coherent optical and spin control and achieve high-visibility two-photon interference. By combining photon-mediated entanglement generation with real-time feedforward, we produce a consistent entangled state independent of the heralding pattern. These results establish waveguide-integrated tin-vacancy centers as a compelling platform for scalable quantum network nodes.",
-      "date": "2026-07-13",
-      "abs_url": "https://arxiv.org/abs/2607.12002v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.12002v1.pdf",
-      "categories": [
-        "quant-ph"
       ]
     }
   ]
