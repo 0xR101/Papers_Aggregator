@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-03T09:53:32.908712Z",
+  "generated_at": "2026-12-04T16:41:06.262711Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.06277v1",
+      "title": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
+      "authors": [
+        "Habitamu Y. Walelign",
+        "Lokendra S. Dhami",
+        "John M. Nichol"
+      ],
+      "abstract": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an in situ method for determining the energy-dependent interface-trap density in Si/SiGe spin-qubit structures based on measuring shifts in the quantum-well turn-on voltage after cooling under different gate biases. We validate our protocol both in simulation and by measuring the difference in interface defect density of a Si/SiGe field-effect transistor before and after annealing.",
+      "date": "2026-12-03",
+      "abs_url": "https://arxiv.org/abs/2612.06277v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06277v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
     {
       "id": "2612.04055v1",
       "title": "Common decoherence sweet-spots in hole spin qubits with aligned quantization axes",
@@ -986,25 +1003,6 @@
       "pdf_url": "https://arxiv.org/pdf/2607.22439v1.pdf",
       "categories": [
         "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.15333v2",
-      "title": "Nanoscale stray fields from micromagnets for optimal spin qubit architecture",
-      "authors": [
-        "Sandrine Lopes",
-        "Quentin Schaeverbeke",
-        "Matthieu M. Desjardins",
-        "Daniel Lacour",
-        "Michel Hehn",
-        "François Montaigne"
-      ],
-      "abstract": "On-chip micromagnets generate local magnetic-field asymmetries, enabling electrical control of spin qubits via electric dipole spin resonance and their integration into circuit quantum electrodynamics (QED) architectures. Accurate prediction of spin-qubit performance requires modeling micromagnet stray fields beyond the saturated-magnet approximation, accounting for nonuniform magnetization. Here, we combine thin-film characterization of Co, Co/Ta multilayers, and CoFe films with nanoscale stray-field measurements using NV-center magnetometry in the unsaturated regime to establish a reliable micromagnetic simulation framework. We show that CoFe micromagnets generate antisymmetric fields in double quantum-dot geometries exceeding +/- 100mT, owing to their high saturation magnetization and favorable magnetocrystalline anisotropy. For spin qubits coupled to microwave resonators, the predicted spin-photon coupling reaches $\\left| g_s/g_c \\right| \\approx 0.5$, where $g_c$ denotes the charge-photon coupling strength of the underlying charge qubit, highlighting the potential for high-fidelity operations in circuit QED architectures.",
-      "date": "2026-07-16",
-      "abs_url": "https://arxiv.org/abs/2607.15333v2",
-      "pdf_url": "https://arxiv.org/pdf/2607.15333v2.pdf",
-      "categories": [
-        "cond-mat.mes-hall"
       ]
     }
   ]
