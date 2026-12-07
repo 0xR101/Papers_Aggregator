@@ -1,7 +1,51 @@
 {
-  "generated_at": "2026-12-06T16:51:33.416518Z",
+  "generated_at": "2026-12-07T21:29:02.459356Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.07350v1",
+      "title": "Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving",
+      "authors": [
+        "Wei-Zhu Liao",
+        "Ao-Ran Li",
+        "Zhen-Zhen Kong",
+        "Rong-Long Ma",
+        "Ning Chu",
+        "Jia-Lu Wang",
+        "Sheng-Kai Zhu",
+        "Chu Wang",
+        "Yi-Fan Lu",
+        "Yi Jin",
+        "Gui-Lei Wang",
+        "Gang Cao",
+        "Hai-Ou Li",
+        "Guo-Ping Guo"
+      ],
+      "abstract": "High-fidelity and robust qubit control is a fundamental requirement for scalable fault-tolerant quantum computation. In semiconductor platforms, however, achieving this goal is particularly challenging due to the presence of substantial charge noise. Here,we introduce a frequency-modulated concatenated continuous drive (FM-CCD) scheme to overcome this challenge, demonstrating a high performance single qubit in a silicon metal-oxide-semiconductor (SiMOS) quantum dot. The FM-CCD technique dramatically enhances the qubits resilience to noise: it extends the dephasing time T2* from 650.6 ns to 90.7 us and improves the Rabi coherence time T2Rabi from 18.9 us to 101.1 us. Furthermore, the idle gate fidelity is elevated from 96.93% to 99.67%, while the fidelities of the Xπ/2 and Yπ/2 gates reach 99.96% and 99.95%, respectively. Subsequent error analysis confirms the robustness of the FM-CCD qubit in the presence of strong charge noise, and theoretical fidelity simulations quantitatively support this result. Moreover, we confirm that the FM-CCD single-qubit gate is compatible with bare two-qubit operations. Together, the above results demonstrate FM-CCD as a promising method for scalable fault-tolerant quantum computing based on silicon spin qubits.",
+      "date": "2026-12-04",
+      "abs_url": "https://arxiv.org/abs/2612.07350v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07350v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
+    {
+      "id": "2612.06832v1",
+      "title": "Optimal Control of Spin Qubit Shuttling in Silicon Devices",
+      "authors": [
+        "Xiao-Yu Dong",
+        "Jun-Wei Luo",
+        "Wen-Long Ma"
+      ],
+      "abstract": "Scalable silicon quantum processors require coherent connections between spatially separated qubits, and spin qubit shuttling offers a promising means of transmitting quantum information. However, current shuttling schemes based on adiabatic control are often limited by nonadiabatic excitations and spin decoherence during shuttling, so an approach that combines local adiabatic control with optimization of the final spin fidelity is highly desirable. Here we develop a framework for optimal control of spin qubit shuttling in silicon devices. The framework incorporates bucket-brigade and conveyor-mode shuttling within a common description of coupled orbital--valley--spin dynamics affected by noise and dissipation. We derive local adiabatic reference waveforms from the nonadiabatic susceptibility and refine them by optimizing the terminal spin-transfer fidelity. For both shuttling models in practical silicon devices, the optimized protocols achieve average transfer infidelities below $10^{-4}$. Our results provide a systematic approach to high-fidelity spin qubit shuttling for scalable silicon quantum processors.",
+      "date": "2026-12-04",
+      "abs_url": "https://arxiv.org/abs/2612.06832v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06832v1.pdf",
+      "categories": [
+        "quant-ph"
+      ]
+    },
     {
       "id": "2612.06277v1",
       "title": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
@@ -960,48 +1004,6 @@
       "pdf_url": "https://arxiv.org/pdf/2607.24967v1.pdf",
       "categories": [
         "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.24521v2",
-      "title": "Thermal Quantum Correlations in Coupled Andreev Spin Qubits with Tunable Superconducting Phase and Spin Orbit Interaction",
-      "authors": [
-        "Mohammad Reza Pourkarimi",
-        "Mina Shiri",
-        "Mehdi Monemi",
-        "Vadim Ohanyan"
-      ],
-      "abstract": "We investigate thermal quantum correlations in two coupled superconducting spin qubits described by an effective Andreev spin-qubit Hamiltonian with spin-orbit interaction. Using Local Quantum Fisher Information (LQFI) and Local Quantum Uncertainty (LQU), we examine the effects of superconducting phase difference, tunneling amplitude, spin-orbit coupling, and temperature. Our results show that quantum correlations decrease with increasing temperature but are enhanced by stronger tunneling and spin-orbit interaction. The superconducting phase induces periodic variations in the correlations through its modulation of the effective exchange couplings. We further demonstrate that larger energy gaps between the ground and first excited states suppress thermal excitations and enhance the stability of quantum correlations. A comparison with negativity reveals the distinct behaviors of these correlation measures, while LQFI is consistently greater than or equal to LQU in the investigated parameter regime. These findings clarify the mechanisms governing thermal quantum correlations and highlight the roles of phase engineering, spin-orbit interaction, and tunneling in protecting quantum resources in superconducting hybrid systems.",
-      "date": "2026-07-27",
-      "abs_url": "https://arxiv.org/abs/2607.24521v2",
-      "pdf_url": "https://arxiv.org/pdf/2607.24521v2.pdf",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.22439v1",
-      "title": "Highly indistinguishable photons from a tin-vacancy spin qubit in diamond",
-      "authors": [
-        "Dennis Herrmann",
-        "Robert Morsch-Golsong",
-        "Tobias Bauer",
-        "Marlon Schäfer",
-        "David Lindler",
-        "Linus Ehre",
-        "Peter van Loock",
-        "Matthew Markham",
-        "Nicola Palmer",
-        "Soumen Mandal",
-        "Oliver Williams",
-        "Christoph Becher"
-      ],
-      "abstract": "Quantum networks promise secure communication, distributed sensing and modular quantum computing by interconnecting distant quantum nodes through photonic links. Extending such networks beyond metropolitan distances requires quantum repeaters to overcome the exponential attenuation of photons in optical fiber. Across all architectures, a key requirement is the indistinguishability of single photons, which directly impacts the fidelity of photonic operations based on two-photon interference, such as Bell-state measurements and fusion gates. Here, we demonstrate generation of highly indistinguishable single photons from a coherently excited tin-vacancy center in diamond, achieving raw Hong-Ou-Mandel interference visibilities exceeding 0.95. By separating intrinsic emitter properties from technical imperfections, we show that decoherence plays a negligible role and that the remaining limitations are predominantly technical in nature, arriving at an intrinsic indistinguishability of up to 0.999. We further show that quantum frequency conversion to the telecom C-band preserves the photon indistinguishability. In combination with the long-lived electron and nuclear spin coherence times, these results establish tin-vacancy centers in diamond as a competitive platform for long-distance quantum networks and photonic quantum information processing. We further substantiate this potential through Monte Carlo simulations of a quantum-repeater link, demonstrating that the SnV-center platform surpasses the bound set by direct transmission.",
-      "date": "2026-07-24",
-      "abs_url": "https://arxiv.org/abs/2607.22439v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.22439v1.pdf",
-      "categories": [
         "quant-ph"
       ]
     }
