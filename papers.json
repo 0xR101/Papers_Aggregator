@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-07T21:29:02.459356Z",
+  "generated_at": "2026-12-08T20:04:31.770972Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.10990v1",
+      "title": "Analysis and control of valley state initialization error in silicon spin qubits",
+      "authors": [
+        "Chanung Park",
+        "Jaemin Park",
+        "Lucas E. A. Stehouwer",
+        "Davide Degli Esposti",
+        "Giordano Scappucci",
+        "Dohun Kim"
+      ],
+      "abstract": "We study valley state initialization errors in a gate-defined $^{28}\\mathrm{Si}/\\mathrm{SiGe}$ double quantum dot. Silicon quantum dots possess a low-energy valley degree of freedom in addition to spin. During Pauli spin blockade (PSB) initialization, charge separation can populate unintended valley branches. We call this process valley leakage and the resulting unintended population the valley leakage population. Experimentally, frequency-resolved Rabi measurements show that the extracted valley leakage population can increase, decrease, or vary nonmonotonically with ramp time and is generally lower in the gate configuration that places the qubit pair farther from the charge sensor. We describe the initialization dynamics with a five-state singlet charge-valley model that includes coherent evolution, finite-temperature phonon transitions, and sensor-induced fluctuations of the local valley coupling. Within the minimal phase-only tunneling model, the relative valley phase organizes the calculated ramp-time regimes, while sensor-induced perturbations modify the leakage population in a phase- and ramp-dependent manner. The model further predicts that the sensor operating point can affect the initialized valley population. Consistent with this prediction, a sensor-plunger-voltage sweep reveals a nonmonotonic dependence of the extracted leakage population on the sensor operating point. Together, these results highlight the role of both the local valley structure and the sensor environment in valley-sensitive initialization.",
+      "date": "2026-12-07",
+      "abs_url": "https://arxiv.org/abs/2612.10990v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10990v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
+    {
+      "id": "2612.09762v1",
+      "title": "A minimal symmetry-faithful tight-binding model of silicon valleys for spin-qubit physics",
+      "authors": [
+        "Seyed Akbar Jafari",
+        "Hendrik J Bluhm"
+      ],
+      "abstract": "Silicon conduction-band valley physics is central to semiconductor quantum technologies, particularly spin qubits, for which valley splitting and its sensitivity to external perturbations are critical. Here, we introduce a minimal, symmetry-complete, four-parameter, two-orbital real-space tight-binding model for silicon valleys in terms of two effective orbitals, $|a\\rangle$ and $|c\\rangle$ residing on the two (anion and cation) FCC sublattices of an effective silicon lattice. Constructed from local orbital components transforming according to the $Δ_1$ and $Δ_{2'}$ representations, these effective orbitals ensure that a Taylor expansion of the local two-band Hamiltonian around the $X$ point reproduces all symmetry-allowed terms of the corresponding $k\\cdot p$ Hamiltonian. The model faithfully captures the electronic dispersion along the entire $Γ-X$ direction. The model directly relates the offset $k_1$ of the conduction-band minima from $X$ point to the diagonal inter-sublattice hopping $t_d$ between the local orbitals on the $a$ and $c$ sites. It also captures the anisotropic effective masses and eliminates the spurious minimum at the $Γ$ point through a Wilson-like mass term. Furthermore, we establish a systematic procedure for mapping strain-induced effects onto the four tight-binding parameters, where the relevant deformation potentials are first determined in the $k\\cdot p$ limit using more elaborate reference models and are then matched to the corresponding small-momentum expansions of our local theory around the $X$ point. We demonstrate this procedure by mapping the effects of shear strain onto the hopping parameters of the real-space model. Reducing the orbital basis from $20$ orbitals to just two, our model enables microscopic simulations of larger silicon spin qubit devices.",
+      "date": "2026-12-06",
+      "abs_url": "https://arxiv.org/abs/2612.09762v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.09762v1.pdf",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall"
+      ]
+    },
     {
       "id": "2612.07350v1",
       "title": "Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving",
@@ -157,7 +193,7 @@
       ]
     },
     {
-      "id": "2611.27140v1",
+      "id": "2611.27140v2",
       "title": "Physical Learning for Autonomous Tuning of Spin Qubits in Electrostatically Defined Quantum Dots",
       "authors": [
         "Leonardo Gaytan",
@@ -169,10 +205,10 @@
         "Sonia Buckley",
         "Meenakshi Singh"
       ],
-      "abstract": "Tuning electrostatically defined quantum dots remains a primary bottleneck in the scalability of semiconductor spin qubits. While existing solutions rely on machine learning algorithms, these approaches require global information, introduce latency bottlenecks, and tax the limited cooling power available at cryogenic stages. Here, we demonstrate an FPGA-in-the-loop learning paradigm that bypasses digital computing overhead by utilizing multiplexed gradient descent (MGD) for tuning. Implemented on an FPGA and an emulated quantum dot device, our system autonomously tracks environmental drift, dynamically recovers from discrete charge jumps, and maintains steady-state stabilization in low signal-to-noise ratio regimes, without prior knowledge of the device's cross-capacitance matrix. The system also navigates the charge-stability landscape to stabilize the quantum dot around optimal operating points. These results demonstrate a ``compute-in-place'' platform, with a logic and power footprint suited to future cryo-CMOS integration, that provides autonomous stabilization of quantum dots at desired operating points, creating an auto-tuning system for spin qubits that is resilient to electrostatic drifts, changing noise profiles, and two-level fluctuations.",
+      "abstract": "Tuning electrostatically defined quantum dots remains a primary bottleneck in the scalability of semiconductor spin qubits. While existing solutions rely on machine learning algorithms, these approaches require global information, introduce latency bottlenecks, and are too computationally demanding to move onto the cryogenic stages, where cooling power is limited. Here, we demonstrate an FPGA-in-the-loop learning paradigm that bypasses computing overhead by utilizing multiplexed gradient descent (MGD) for tuning. Implemented on an FPGA and an emulated quantum dot device, our system autonomously tracks environmental drift, dynamically recovers from discrete charge jumps, and maintains steady-state stabilization in the presence of noise, without prior knowledge of the device's cross-capacitance matrix. The system also navigates the charge-stability landscape to stabilize the quantum dot around optimal operating points. These results demonstrate a ``compute-in-place\" platform with a logic and power footprint suited to future cryo-CMOS integration. By autonomously stabilizing quantum dots at desired operating points, the platform provides a resilient auto-tuning solution for spin qubits.",
       "date": "2026-11-20",
-      "abs_url": "https://arxiv.org/abs/2611.27140v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.27140v1.pdf",
+      "abs_url": "https://arxiv.org/abs/2611.27140v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.27140v2.pdf",
       "categories": [
         "quant-ph",
         "cond-mat.mes-hall"
@@ -963,45 +999,6 @@
       "date": "2026-07-29",
       "abs_url": "https://arxiv.org/abs/2607.27067v1",
       "pdf_url": "https://arxiv.org/pdf/2607.27067v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.26019v1",
-      "title": "Predicting the Slow Drift of Nuclear Spin Noise in Semiconductor Spin Qubits",
-      "authors": [
-        "Wayne M. Witzel",
-        "Jesse J. Lutz",
-        "Matthew D. Grace",
-        "Natalie D. Foster",
-        "Ryan M. Jock",
-        "Dwight R. Luhman"
-      ],
-      "abstract": "The dynamics of a nuclear spin bath generates magnetic noise that is a key contributor to the decoherence of electron spin qubits in electrostatically-defined quantum dots. In this paper, we extend the cluster correlation expansion (CCE) technique, which has proven useful for predicting solid-state qubit coherence times across various settings but is limited to shorter time scales, to incorporate stochastic treatments of cluster dynamics in order to efficiently predict slow drifting Overhauser fields over longer time scales. This approach combines quantum evolution with classical rate matrices to enable simulation across a wide range of temporal regimes required to simulate, for example, the long-time convergence of the ergodic $T_2^*$ from Ramsey experiments. Our methodology is validated against experimental data from various silicon spin qubit systems, demonstrating a strong agreement between simulation and measurement of Ramsey experiments presented in the form of $T_2^*$ versus averaging time, autocorrelation functions, as well as power spectral densities. Furthermore, we demonstrate significant back-action effects through modeling and experiment; specifically, the dynamics of the nuclear spin bath depends upon the electron spin occupation schedule. Finally, our modeling quantitatively predicts the benefits from compensating for the slow drift of Overhauser fields in qubit operations. Our findings indicate that compensating for an Overhauser rotation measured $Δt$ in the past results in an effective $T_2^*$, which we denote $\\tilde{T}_2^*(Δt)$ for clarity, under certain scenarios of interest, can be one or two orders of magnitude larger than the ergodic $T_2^*$ if the Overhauser rotation is re-characterized every 100 milliseconds; that is, $\\tilde{T}_2^*(Δt = 100~{\\rm ms})$ can be $10$ to $100$ times larger than $T_2^*$.",
-      "date": "2026-07-28",
-      "abs_url": "https://arxiv.org/abs/2607.26019v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.26019v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.24967v1",
-      "title": "Spin-cQED with bulk germanium spin qubits",
-      "authors": [
-        "A. -F. Kalo",
-        "E. A. Rodríguez-Mena",
-        "J. C. Abadillo-Uriel",
-        "M. Filippone",
-        "Y. -M. Niquet"
-      ],
-      "abstract": "Unstrained bulk germanium is a particularly attractive material for circuit quantum electrodynamics with spins (spin-cQED). We show, through systematic modeling and comparison with state-of-the-art strained germanium heterostructures, that hole spins in bulk germanium double quantum dots readily reach the strong-coupling regime with superconducting microwave resonators, achieving spin-photon coupling strengths $g_s/2π\\gtrsim100$\\,MHz. This enhancement originates from large spin-orbit interactions beyond the perturbative regime. In addition, the coupling is much less sensitive to the orientation of the applied magnetic field, which shall ease operation and limit the impact of device-to-device variability. Our results establish bulk germanium as a compelling platform for scalable spin-cQED.",
-      "date": "2026-07-27",
-      "abs_url": "https://arxiv.org/abs/2607.24967v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.24967v1.pdf",
       "categories": [
         "cond-mat.mes-hall",
         "quant-ph"
