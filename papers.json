@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-08T20:04:31.770972Z",
+  "generated_at": "2026-12-09T23:08:55.794076Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.11955v1",
+      "title": "Highly Controllable Spin Qubits in Proximitized Bilayer Graphene Quantum Dots",
+      "authors": [
+        "David T. S. Perkins",
+        "Ivan Verstraeten",
+        "Bert Jorissen",
+        "Lucian Covaci",
+        "Aires Ferreira"
+      ],
+      "abstract": "Bilayer graphene (BLG) quantum dots (QDs) are emerging as promising candidates for quantum devices for sensing and computing applications. Chiefly, the prospects of BLG QDs for qubits have been bolstered by spectacular recent progress, including, among others, the demonstrations of long spin relaxation times, single-shot spin readout and spin blockade. However, for BLG-based QDs to reach their full potential as platforms to operate qubits, proximity effects from other van der Waals materials will need to be explored. Here, we theoretically show that the single-particle spectrum of BLG QDs proximitized by atomically thin semiconductors features spin-orbit anticrossings between states of opposite spin (i.e. a spin-clock transition) at accessible energies, which can be exploited as a robust long-lived qubit. This novel spin qubit is highly tunable by perpendicular electric fields and twist-angle control and admits new prospects for coherent electrical manipulation. Specifically, the application of an inter-layer voltage pulse is shown to drive fast Rabi oscillations on the spin-qubit.",
+      "date": "2026-12-07",
+      "abs_url": "https://arxiv.org/abs/2612.11955v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11955v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall"
+      ]
+    },
     {
       "id": "2612.10990v1",
       "title": "Analysis and control of valley state initialization error in silicon spin qubits",
@@ -977,31 +995,6 @@
       "categories": [
         "quant-ph",
         "cond-mat.mes-hall"
-      ]
-    },
-    {
-      "id": "2607.27067v1",
-      "title": "A Degenerate Singlet-Triplet Qubit with All-Electrical Orthogonal Control",
-      "authors": [
-        "Phuong X. Nguyen",
-        "Konstantinos Tsoukalas",
-        "Jann H. Ungerer",
-        "Julian Santen",
-        "Valentin John",
-        "Stefan D. Oosterhout",
-        "Lucas Stehouwer",
-        "Stefano Bosco",
-        "Giordano Scappucci",
-        "Menno Veldhorst",
-        "Amir Yacoby"
-      ],
-      "abstract": "Singlet-triplet qubits offer an attractive encoding for semiconductor quantum computing, combining ancilla-free readout, reduced sensitivity to common-mode noise, and baseband voltage control. However, the Zeeman energy difference $ΔE_\\mathrm{Z}$ is typically fixed by local magnetic field gradients or $g$-factor inhomogeneities, leaving the exchange interaction $J$ as the only dynamically tunable parameter. This always-on $ΔE_\\mathrm{Z}$ precludes orthogonal control of the qubit's rotation axes and introduces unwanted state rotations during idling. Here we demonstrate all-electrical orthogonal control of a degenerate singlet-triplet (DST) qubit formed by two hole spins in a germanium double quantum dot. Exploiting the electrically tunable anisotropic $g$-factors of the two spins, we identify a regime where both $ΔE_\\mathrm{Z}$ and $J$ vanish, making the $S$ and $T_0$ states degenerate at the idle point. By applying only baseband voltage pulses, we independently control both $J$ and $ΔE_\\mathrm{Z}$, enabling fully orthogonal $Z$- and $X$-axis rotations. Randomized benchmarking yields an average physical single-qubit gate fidelity of 99.53\\% for a gate duration of approximately 100 ns. Finally, we electrically tune the degenerate point across a wide range of magnetic field orientations, enabling operation in a regime of enhanced coherence time and offering a route towards multi-qubit scaling under a shared global magnetic field.",
-      "date": "2026-07-29",
-      "abs_url": "https://arxiv.org/abs/2607.27067v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.27067v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
       ]
     }
   ]
