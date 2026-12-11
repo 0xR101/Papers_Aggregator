@@ -1,7 +1,48 @@
 {
-  "generated_at": "2026-12-09T23:08:55.794076Z",
+  "generated_at": "2026-12-11T01:12:17.690918Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.15143v1",
+      "title": "A Vertically Stacked Semiconductor Spin Qubit Array",
+      "authors": [
+        "Dario Denora",
+        "Pietro Borghi",
+        "Marion Bassi",
+        "Naoual El Yazidi",
+        "Michèle Jakob",
+        "Lucas E. A. Stehouwer",
+        "Setareh Kazemzadeh",
+        "Giordano Scappucci",
+        "Stefano Bosco",
+        "Menno Veldhorst"
+      ],
+      "abstract": "High qubit connectivity is essential for quantum computation, but semiconductor spin qubits have so far been limited to a single plane, which restricts their connectivity and routing paths. Here, we demonstrate that spin qubits can also be vertically integrated and routed between planes. To this end, we realize an addressable bilayer hole spin qubit array in a strained germanium double quantum well. Pauli spin blockade between vertically stacked dots provides vertical single-spin initialization and readout. We show coherent shuttling within and between layers and obtain single-qubit gate fidelities of 99% at every site. We measure and model the $g$-tensors and find that they depend on the layer and on the charge occupation, which we propose as knobs to locally engineer qubit properties. These results motivate three-dimensional spin qubit architectures for high-connectivity quantum circuits compatible with semiconductor manufacturing.",
+      "date": "2026-12-09",
+      "abs_url": "https://arxiv.org/abs/2612.15143v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15143v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ]
+    },
+    {
+      "id": "2612.14119v1",
+      "title": "Dipolar Ising coupling between electron and hole spin qubits in ambipolar SiMOS quantum dots",
+      "authors": [
+        "Declan Walden",
+        "Bohdan Khromets",
+        "Jonathan Baugh"
+      ],
+      "abstract": "Electron and hole spin qubits offer complementary capabilities for silicon quantum processors, motivating architectures that combine electron-mediated quantum information transport with electrically controlled hole-spin processing. We propose a longitudinal electric dipole-dipole interaction between spatially separated electron and hole spin qubits in adjacent ambipolar SiMOS double quantum dots. A magnetic field gradient and site-dependent hole $g$-tensors generate spin-conditioned charge dipoles, producing a direct Ising coupling $f_{ZZ}$. For representative device parameters, we estimate a screened coupling of order 20 MHz and an entangling gate duration of tens of nanoseconds. At the symmetric bias point, the first-order detuning sensitivity of the interaction is strongly suppressed, while individual qubit frequencies remain charge sensitive. Simultaneous refocusing of both spins suppresses local dephasing while preserving the entangling interaction. Stronger tunnel coupling reduces leading-order tunnel-noise sensitivity but weakens the spin-conditioned dipoles and lengthens the gate, producing a tradeoff between gate speed and charge-noise-induced error. For the refocused gate, fidelity depends on the detuning-noise spectrum sampled by the control pulses. For the reference gate and the independent $1/f^α$ noise spectra considered, the predicted 99% fidelity threshold corresponds to a detuning-noise amplitude spectral density of approximately $20~\\mathrm{peV}/\\sqrt{\\mathrm{Hz}}$ at 30 MHz. Correlated electrical fluctuations can suppress gate errors through interaction-mediated detuning noise cancellation and potentially through opposite responses of electron and hole tunnel couplings to a common fluctuation. We propose state-dependent electric dipole spin resonance spectroscopy as an experimental test of the interaction.",
+      "date": "2026-12-09",
+      "abs_url": "https://arxiv.org/abs/2612.14119v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.14119v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
     {
       "id": "2612.11955v1",
       "title": "Highly Controllable Spin Qubits in Proximitized Bilayer Graphene Quantum Dots",
@@ -959,42 +1000,6 @@
       "categories": [
         "cond-mat.mes-hall",
         "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.29206v1",
-      "title": "Chiral magnons for spin-qubit state transfer",
-      "authors": [
-        "Martijn Dols",
-        "Carlos Gonzalez-Ballestero",
-        "Mikhail Cherkasskii",
-        "Christian L. Degen",
-        "Victor A. S. V. Bittencourt",
-        "Silvia Viola Kusminskiy"
-      ],
-      "abstract": "We propose a protocol where chiral magnons mediate a state transfer between two distant spin qubits. The protocol is implemented by varying the coupling between the spin qubits and the magnons in time, such that an arbitrary state is transferred from one qubit to the other. The modulation of the coupling is performed such that the two-spin-qubit state is kept as a dark state of the magnon bath, bypassing the associated losses. We show that the protocol can be realized on a hybrid system composed of two nitrogen-vacancy (NV) centers coupled to the nonreciprocal and chiral magnon modes of an yttrium iron garnet (YIG) stripe. We propose two methods to achieve the time modulation of the NV-magnon coupling: i) the NV-magnet distance of both NV centers is varied; ii) the external magnetic field and the NV-magnet distance of one NV center are varied. We evaluate the implementability of both methods numerically, including the constraints on the temperature, and the dephasing time and minimal lifetime of the spin qubits required for high-fidelity state transfer. We find that using realistic experimental parameters, a state transfer between NV centers at a distance of several microns can be achieved with a fidelity $\\gtrsim 0.95$. Our findings expand the toolbox of magnonics for quantum information purposes.",
-      "date": "2026-07-31",
-      "abs_url": "https://arxiv.org/abs/2607.29206v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.29206v1.pdf",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2607.27527v1",
-      "title": "Noise-resilient and Scalable Quantum Error Correction for Nuclear Spin Qubits in Silicon with Electron Shuttling",
-      "authors": [
-        "Wayne M. Witzel",
-        "Matthew D. Grace",
-        "Dwight R. Luhman"
-      ],
-      "abstract": "Nuclear spin qubits in silicon are well-isolated from their environment. Consequently, they have very long lifetimes and low sensitivity to noise, but this also suggests that control and measurement is challenging. We introduce electron pair interferometry (EPI), a protocol to overcome this challenge and maintain robustness to noise. EPI is implemented using an array of quantum dots with isoelectronic nuclear spin qubits located in the dots. A pair of electrons are initialized into a singlet ground state, split apart, and shuttled to the dots containing nuclear spin qubits. We show it is possible to coherently transfer the parity of the nuclei onto the measurable state of singlet/triplet-encoded electrons. Global nuclear magnetic resonance (NMR) can be used to change bases and implement dynamical decoupling (DD). Combined with selective hyperfine-induced $Z_π$ rotations, our gate set is complete for universal quantum computation, tailored to Calderbank-Shor-Steane (CSS) quantum error correction, and robust to noise. We discuss very low sensitivity to charge noise and study the sensitivity to both DC and AC magnetic field inhomogeneity which depends strongly on their relative strengths.",
-      "date": "2026-07-29",
-      "abs_url": "https://arxiv.org/abs/2607.27527v1",
-      "pdf_url": "https://arxiv.org/pdf/2607.27527v1.pdf",
-      "categories": [
-        "quant-ph",
-        "cond-mat.mes-hall"
       ]
     }
   ]
