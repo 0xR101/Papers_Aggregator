@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-13T23:31:41.244737Z",
+  "generated_at": "2026-12-15T04:35:42.946609Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.18874v1",
+      "title": "Fully autonomous tuning of a modular spin qubit tile",
+      "authors": [
+        "Cornelius Carlsson",
+        "Federico Poggiali",
+        "Asser Elsayed",
+        "Barnaby van Straaten",
+        "Damien Crielaard",
+        "Lucas E. A. Stehouwer",
+        "Menno Veldhorst",
+        "Giordano Scappucci",
+        "Natalia Ares"
+      ],
+      "abstract": "Scaling spin-based quantum processors requires statistical insight into qubit performance. Quantifying this performance, which depends intricately on the host material and fabrication processes, necessitates the measurement of large ensembles of quantum devices. Repeated manual measurements, however, are time-consuming and not amenable to fast feedback cycles. Here, we alleviate this bottleneck by introducing a fully autonomous tuning pipeline for existing crossbar chips designed to benchmark semiconductor spin qubits. Using classical computer vision methods, deep learning, and Bayesian optimisation, our pipeline autonomously tunes up a singlet-triplet qubit and a pair of Loss-DiVincenzo qubits. In demonstrating this, we establish the machine learning tools toward high-throughput spin qubit characterisation, providing a route to the accelerated development of quantum computing platforms.",
+      "date": "2026-12-11",
+      "abs_url": "https://arxiv.org/abs/2612.18874v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18874v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall"
+      ]
+    },
     {
       "id": "2612.17296v1",
       "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
@@ -976,31 +998,6 @@
       "date": "2026-08-09",
       "abs_url": "https://arxiv.org/abs/2608.08475v1",
       "pdf_url": "https://arxiv.org/pdf/2608.08475v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.07929v1",
-      "title": "All-electrical Coherent Control of a Single Rare-earth Spin Qubit",
-      "authors": [
-        "Yaowu Liu",
-        "Dasom Choi",
-        "Stefano Reale",
-        "Jeongmin Oh",
-        "Seorhin Choi",
-        "Lei Fang",
-        "We-hyo Soe",
-        "Arzhang Ardavan",
-        "Andreas J. Heinrich",
-        "Soo-hyon Phark",
-        "Fabio Donati"
-      ],
-      "abstract": "Electrical control of single spin qubits is a major frontier for nanoscale, high-speed, and scalable quantum devices. Yet, extending it to highly shielded rare-earth 4f electrons remains an experimental challenge across solid-state platforms. Here we demonstrate all-electrical coherent control of a single Er electron spin, which is exchange-coupled to a nearby Ti atom. Scanning tunneling microscopy-based electron spin resonance with three-dimensional magnetic-field control enables comprehensive mapping of the resonance and Rabi frequencies, revealing pronounced anisotropies in both the Er g-tensor and the Er-Ti exchange interaction. The electrical modulation of the anisotropic Er-Ti coupling results in an efficient drive of the Er spin, allowing us to achieve near-gigahertz Rabi frequencies - a ten-fold improvement over the present record for rare-earth spin qubits. By establishing anisotropic exchange as a general resource for electrically accessing shielded rare-earth spins, our results open a new route to ultrafast and local control of rare-earth spins in solid-state quantum devices.",
-      "date": "2026-08-08",
-      "abs_url": "https://arxiv.org/abs/2608.07929v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.07929v1.pdf",
       "categories": [
         "cond-mat.mes-hall",
         "quant-ph"
