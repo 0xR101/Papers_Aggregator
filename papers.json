@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-17T14:54:47.290082Z",
+  "generated_at": "2026-12-18T14:44:47.890314Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.29201v1",
+      "title": "Andreev Hole Spin Qubit",
+      "authors": [
+        "D. Michel Pino",
+        "Rubén Seoane Souto",
+        "Maria José Calderón",
+        "José Carlos Abadillo-Uriel",
+        "Ramón Aguado"
+      ],
+      "abstract": "Hole spins in planar germanium (Ge) combine all-electrical control, sweet spots, and weak hyperfine coupling. Embedding a Ge quantum dot in a Josephson junction would add the superconducting phase as a control knob, as proposed for Andreev spin qubits, a promising route whose practical appeal has so far relied on a zero-field spin-orbit splitting that may be small for planar Ge junctions. Here we show that such a splitting is not a prerequisite for defining an Andreev hole spin qubit in planar Ge, which makes this architecture viable in a wider range of junctions and materials. We consider a quantum dot in a planar Ge hole gas, coupled through two gate-tunable barriers to two proximitized regions, described by a Hamiltonian derived from a Luttinger-Kohn model. In a magnetic field, two mechanisms, the magnetotunneling and the Knight shift, produce a spin-dependent Josephson term that is not parallel to the Zeeman field. Importantly, this results in a spin quantization axis and Larmor vector which are phase dependent, thus making the superconducting phase a spin knob with clear spectroscopic fingerprints. Every knob can be chosen to protect operation at sweet spots with fast resonant and baseband manipulation within a single dot. These results bring Andreev hole spin qubits within reach of platforms where the zero-field splitting is small: a spin-orbit splitting, where present, enhances the tunability, but is not a requirement.",
+      "date": "2026-12-17",
+      "abs_url": "https://arxiv.org/abs/2612.29201v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.29201v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ]
+    },
     {
       "id": "2612.25387v1",
       "title": "Quantum state superconducting diode effect through a pair of Andreev spin qubits",
@@ -982,23 +1001,6 @@
       "categories": [
         "cond-mat.mes-hall",
         "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.14214v1",
-      "title": "Exchange-only qubit stabilized by a single-spin qubit",
-      "authors": [
-        "Irina Heinz",
-        "Mira Sharma",
-        "Joris Kattemölle"
-      ],
-      "abstract": "Hybrid approaches that combine different spin qubit encodings offer promising advantages. In particular, the additional degrees of freedom available in exchange-only qubits and their extensions enable enhanced spin lifetimes and facilitate error detection through the use of auxiliary spins. We show that integrating Loss-DiVincenzo with exchange-only qubits provides a practical route to realizing these benefits while remaining compatible with spin-shuttling architectures. We further demonstrate how the singlet-only exchange-only qubit can be employed for error detection, and we present a fault-tolerant $π$-rotation about each of the three control axes of the (singlet-only) exchange-only qubit. By enabling error detection at the lowest encoding level, our approach effectively converts charge and nuclear noise into erasures, thereby suppressing error propagation and potentially enhancing the performance of quantum error-correction schemes. More broadly, our work establishes a new perspective on the singlet-only exchange-only qubit as a logical encoding, opening the door to fault-tolerant gate constructions and spin-tailored quantum error-correction protocols for semiconductor-based quantum computing.",
-      "date": "2026-08-14",
-      "abs_url": "https://arxiv.org/abs/2608.14214v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.14214v1.pdf",
-      "categories": [
-        "quant-ph",
-        "cond-mat.mes-hall"
       ]
     }
   ]
