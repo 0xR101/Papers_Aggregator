@@ -1,7 +1,63 @@
 {
-  "generated_at": "2026-12-21T17:39:03.923522Z",
+  "generated_at": "2026-12-22T15:36:56.335868Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.34861v1",
+      "title": "High-fidelity coherent control of $^{87}$Sr nuclear-spin qubits in a cryogenic environment",
+      "authors": [
+        "Xintong Su",
+        "Roberto Franco",
+        "Valerio Amico",
+        "Jonas Drotleff",
+        "Justin Müller",
+        "Dalila Rivero",
+        "Junhyeok Hur",
+        "Christian Groß"
+      ],
+      "abstract": "Nuclear spins of alkaline-earth atoms offer a promising qubit encoding for neutral-atom quantum processors. The isotope $^{87}$Sr features ten nuclear-spin states in its electronic ground state, but the equal energy spacing complicates the isolation of a qubit subspace. Furthermore, entangling gates in neutral-atom processors typically rely on coupling to Rydberg states, which are susceptible to the electromagnetic environment, in particular, to thermal radiation. Here, we demonstrate high-fidelity control of $^{87}$Sr nuclear-spin qubits in an optical tweezer array inside a cryogenic environment. We show that strong magnetic fields allow us to solve the control challenge of isolating a qubit subspace out of the ten-state nuclear-spin manifold and demonstrate qubit control characterized by randomized benchmarking at the permille infidelity level. Superconducting coils of large inductance generate the magnetic field, and we demonstrate a coherence time of several hundred milliseconds and its extension to the multi-second scale by a single spin-echo pulse. Our results show that high-fidelity control of a qubit embedded in a large nuclear spin is compatible with a shielded cryogenic environment, and they pave the way toward a full architecture for cryogenic quantum computation with alkaline-earth atoms.",
+      "date": "2026-12-21",
+      "abs_url": "https://arxiv.org/abs/2612.34861v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.34861v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.quant-gas",
+        "physics.atom-ph"
+      ]
+    },
+    {
+      "id": "2612.32961v1",
+      "title": "Generalized Bicycle Codes and Logical Gates on Spin-Qubit Railways",
+      "authors": [
+        "Arun John Moncy",
+        "Reza Dastbasteh",
+        "Josu Etxezarreta Martinez",
+        "Ruben M. Otxoa"
+      ],
+      "abstract": "Generalized Bicycle (GB) codes yield sparse quantum low-density parity-check (QLDPC) codes when defined by low-weight circulant polynomials. Their connectivity-4 instances encode two logical qubits per $[[2n,2,d]]$ block with weight-four stabilizers---a structure especially attractive for CMOS-compatible semiconductor quantum dot architectures. Simultaneously, however, their practical implementation on hardware-constrained platforms such as the bilinear $2\\times N$ spin-qubit railway---where connectivity is limited to short-range nearest-neighbor exchange and coherent electron shuttling---has not been fully characterized. Here, we present a systematic mapping of connectivity-4 GB codes to bilinear ($2\\times N$) and trilinear ($3\\times N$) spin-qubit railways. We obtain cyclic shuttling schedules for syndrome extraction and show how hook errors can be suppressed by enforcing a left-to-right entanglement order, halving the $\\mathcal{O}(d^2)$ transport trajectory on the parallel $3\\times N$ array. We then extend the mapping to the Clifford-deformed non-CSS XXZZ variant, which exploits the dominant phase-flip bias to achieve higher thresholds and halves the Megaquop physical-qubit footprint per logical qubit relative to rotated surface codes. Finally, we embed the logical Pauli operators and derive architectural protocols for fault-tolerant logical CNOT and global Hadamard gates via transversal single-qubit operations and data-qubit permutations, analytically quantifying their exchange-SWAP overhead on the architecture.",
+      "date": "2026-12-20",
+      "abs_url": "https://arxiv.org/abs/2612.32961v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32961v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
+    {
+      "id": "2612.32487v1",
+      "title": "Candidate Open-Quantum-System Design Principles from Biological Magnetoreceptors to Biomimetic Spin Qubits: Subnormalized Dynamics and Candidate Control Strategies",
+      "authors": [
+        "Valentyna Sirenko"
+      ],
+      "abstract": "Living organisms and biomimetic quantum technologies share a central challenge: sustaining electron-spin coherence in warm, noisy environments. Photoinduced spin-correlated radical pairs (SCRPs), such as flavin--tryptophan ($\\mathrm{FAD}^{\\bullet -}$--$\\mathrm{TrpH}^{\\bullet +}$) in cryptochromes and photolyases, act as geomagnetic sensors at $300\\,\\mathrm{K}$ and optically addressable singlet--triplet ($S$--$T_0$) qubits. Rather than cryogenic isolation, these systems operate in open, non-trace-preserving regimes where thermal relaxation ($T_1, T_2$) competes with spin-selective recombination ($k_S, k_T$). Here, we connect molecular design with non-trace-preserving dynamical control. Mapping subnormalized density matrices onto a truncated Bloch cone ($\\|\\mathbf{r}\\| \\le r_0 \\le 1$) separates genuine decoherence from population filtering driven by asymmetric escape. Protein pockets, deuterated MOFs, and $^{12}\\mathrm{C}$-nanographene hosts can fix inter-radical separations near $r \\approx 1.8\\,\\mathrm{nm}$ ($J \\approx 0$), where dipolar splitting ($|D| \\approx 14\\,\\mathrm{MHz}$) mixes $T_0$ with $T_{\\pm}$; whether this benefits $S$--$T_0$ operation or compass anisotropy requires full spin-Hamiltonian calculations, and it is not claimed to be optimal. These scaffolds motivate three candidate strategies with explicit working conditions: Zeno suppression of transitions between a specified subspace, conditional local filtering by an immobilized paramagnetic scavenger, and clock-transition operation. We separate established results from proposed extensions, highlight the purity--yield trade-off, and outline a roadmap for multi-spin modeling, Floquet--Lindblad driving, and ambient molecular spin qubits.",
+      "date": "2026-12-19",
+      "abs_url": "https://arxiv.org/abs/2612.32487v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.32487v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
     {
       "id": "2612.29201v1",
       "title": "Andreev Hole Spin Qubit",
@@ -926,81 +982,6 @@
       "categories": [
         "quant-ph",
         "cond-mat.mes-hall"
-      ]
-    },
-    {
-      "id": "2608.19696v2",
-      "title": "Coherence protection of a silicon hole spin qubit with phase-modulated microwave driving",
-      "authors": [
-        "Sayyid I. Ibad",
-        "Yusuke Sato",
-        "Takuma Kuno",
-        "Itaru Yanagi",
-        "Toshiyuki Mine",
-        "Ryuta Tsuchiya",
-        "Digh Hisamoto",
-        "Hiroyuki Mizuno",
-        "Raisei Mizokuchi",
-        "Jun Yoneda",
-        "Tetsuo Kodera"
-      ],
-      "abstract": "Hole spins in silicon quantum dots are a promising platform for quantum computing due to their strong intrinsic spin-orbit coupling (SOC), which enables fast, all-electrical control. However, this coupling also increases their susceptibility to charge noise, thereby limiting coherence times. Moreover, holes in silicon are also affected by hyperfine interactions with residual nuclear spins in the silicon substrate, introducing a non-negligible source of low-frequency noise. Here, we implement a phase-modulated concatenated continuous driving (CCD) technique for hole spin qubits to suppress low-frequency noise through microwave phase modulation. This approach stabilizes Rabi oscillations and extends the oscillation decay time compared to the conventional method. Furthermore, by defining a qubit in the CCD frame, we achieve coherent control while simultaneously protecting the qubit from noise, confirming coherence protection during gate operations. These results demonstrate a viable route toward noise-robust hole spin qubits.",
-      "date": "2026-08-20",
-      "abs_url": "https://arxiv.org/abs/2608.19696v2",
-      "pdf_url": "https://arxiv.org/pdf/2608.19696v2.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.18483v1",
-      "title": "Superfast hole spin qubits enabled by uniaxial strain-boosted spin-orbit coupling",
-      "authors": [
-        "Yi-Xu Wang",
-        "Yang Liu",
-        "Shan Guan",
-        "Jun-Wei Luo",
-        "Shu-Shen Li"
-      ],
-      "abstract": "Two-dimensional (2D) electron/hole gases confined in semiconductor heterostructures suffer from weak Rashba spin-orbit coupling (SOC) for manipulating spin degreee of freedom via an electric rather than a magnetic field. Here, we show that complementary metal-oxide-semiconductor technology-accessible strain could substantially enhance the linear Rashba SOC of the top hole subband in Ge/SiGe quantum wells (QWs) to a level comparable to that of 2D Rashba materials through enhancing the mixture of the light-hole and heavy-hole bands. We further show that strongly enhanced Rashba SOC boosts the Rabi frequency of hole spin qubits confined in Ge/SiGe QWs by two orders of magnitude to an unprecedented 40 GHz, more than one order of magnitude faster than other qubit platforms. We also demonstrate that the hole spin rotation with Rabi frequency > 25 GHz enters a new regime being immune to gate control-induced electric noise, opening a new avenue to simultaneously improve the gate speed and gate fidelity. Our findings provide a new routine to substantially enhance the Rashba SOC in 2D semiconductor hole gases to a level that is great for spintronic applications.",
-      "date": "2026-08-19",
-      "abs_url": "https://arxiv.org/abs/2608.18483v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.18483v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.16716v1",
-      "title": "Engineering two-qubit gates via anisotropic exchange in germanium spin qubits",
-      "authors": [
-        "Leonardo Massai",
-        "Bence Hetényi",
-        "Eoin G. Kelly",
-        "Inga Seidler",
-        "Konstantinos Tsoukalas",
-        "Michele Aldeghi",
-        "Alexei Orekhov",
-        "Lisa Sommer",
-        "Marta Pita-Vidal",
-        "Uwe von Lüpke",
-        "Stephan Paredes",
-        "Stephen W. Bedell",
-        "Felix J. Schupp",
-        "Matthias Mergenthaler",
-        "Gian Salis",
-        "Andreas Fuhrer",
-        "Patrick Harvey-Collard"
-      ],
-      "abstract": "Germanium hole spin qubits are a promising and versatile platform for quantum computation and simulation. In this system, strong spin-orbit interaction (SOI) renders the single-qubit $g$-tensor anisotropic and electrically tunable, enabling operational sweet spots with reduced noise sensitivity. SOI also transforms the isotropic two-qubit exchange coupling into an anisotropic tensor whose geometry is inherited from the single-qubit $g$-tensors and spin-flip tunnelling. Here, using two hole spin qubits in a strained-germanium quantum well and full vector control of the magnetic field, we map this exchange tensor, separate it into longitudinal and transverse components, and show that they govern controlled-phase and SWAP-like dynamics, respectively. We find that the longitudinal exchange can be tuned via the magnetic field orientation from a conventional positive value, through zero, to an effectively negative one, as measured by inverted exchange-split spin transitions. The magnetic field direction thus provides continuous control over the interaction Hamiltonian: at a point of purely transverse exchange, we engineer a single-pulse baseband iSWAP, unattainable under isotropic exchange. Linking $g$-tensor geometry to exchange anisotropy establishes native Hamiltonian engineering, enabling spin-based quantum simulation and gate sets selected by the global field orientation alone.",
-      "date": "2026-08-17",
-      "abs_url": "https://arxiv.org/abs/2608.16716v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.16716v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
       ]
     }
   ]
