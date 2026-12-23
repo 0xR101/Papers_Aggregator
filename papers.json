@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-22T15:36:56.335868Z",
+  "generated_at": "2026-12-23T15:34:12.482624Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.37412v1",
+      "title": "Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet",
+      "authors": [
+        "Sudipto Das",
+        "Domonkos Svastits",
+        "Aritra Sen",
+        "András Pályi"
+      ],
+      "abstract": "Electron spin states confined in semiconductor quantum dots constitute a promising physical platform for the realization of a scalable, universal quantum computing architecture. In such devices, readout is typically achieved by Pauli-blockade spin-to-charge conversion in a double quantum dot (DQD) and subsequent charge sensing using a nearby quantum point contact (QPC) or single-electron transistor. Often, micromagnets are used to provide a magnetic-field gradient enabling single-qubit gates with electric drive. In this work, we investigate two different mechanisms during charge sensing with a QPC that can cause unwanted back-action. Firstly, a finite residual tunneling amplitude inside the DQD can lead to leakage and reduced readout fidelity. Secondly, due to the magnetic field gradient and the fluctuating electric field caused by the QPC electrons, the spins feel a fluctuating magnetic field. This can lead to leakage from the computational subspace even when tunneling between the dots of the DQD is completely switched off. The latter mechanism is `hidden', i.e., leakage has no effect on the charge sensor's signal. We further quantify how instrumental noise and QPC charge noise influence the quality of the readout and alter the optimal integration time. Our results show that leakage due to measurement back-action can be a dominant error source in the presence of a micromagnet, and we suggest possible practical strategies for its mitigation.",
+      "date": "2026-12-22",
+      "abs_url": "https://arxiv.org/abs/2612.37412v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.37412v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ]
+    },
     {
       "id": "2612.34861v1",
       "title": "High-fidelity coherent control of $^{87}$Sr nuclear-spin qubits in a cryogenic environment",
@@ -963,24 +981,6 @@
       "abs_url": "https://arxiv.org/abs/2608.21542v1",
       "pdf_url": "https://arxiv.org/pdf/2608.21542v1.pdf",
       "categories": [
-        "cond-mat.mes-hall"
-      ]
-    },
-    {
-      "id": "2608.20833v1",
-      "title": "Coherence-Based Identification of Carbon-Based Spin Qubits in Hexagonal Boron Nitride from First Principles",
-      "authors": [
-        "Hyeonsu Kim",
-        "Jaewook Lee",
-        "Huijin Park",
-        "Hosung Seo"
-      ],
-      "abstract": "Carbon-related defects in hexagonal boron nitride are promising room-temperature single-spin qubits and quantum sensors, but their atomic structures remain largely unidentified. Here we show, using first-principles calculations of electron-spin decoherence, that the atomic structure of each defect is imprinted in its spin coherence. Mapping the Hahn-echo dynamics of seven candidate carbon defects across magnetic field and four isotope-engineered nuclear-spin baths, we find that electron-spin-echo envelope modulation emerges at defect-specific magnetic fields, at which the nearest-neighbor nuclear spins satisfy a cancellation condition set by their hyperfine and quadrupole couplings. Both the fields and the modulation frequencies follow from an analytical model using computed hyperfine and quadrupole tensors alone, and they shift or vanish upon isotope substitution. At low fields, the field dependence of the coherence time separates the defects into two classes according to the sublattice occupied by carbon. These decoherence fingerprints, directly testable in isotope-engineered samples, establish a structural identification route complementary to optical spectroscopy.",
-      "date": "2026-08-21",
-      "abs_url": "https://arxiv.org/abs/2608.20833v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.20833v1.pdf",
-      "categories": [
-        "quant-ph",
         "cond-mat.mes-hall"
       ]
     }
