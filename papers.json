@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-24T15:28:38.384464Z",
+  "generated_at": "2026-12-25T15:30:36.316505Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.40163v1",
+      "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
+      "authors": [
+        "Zackary White",
+        "Evan Wilson",
+        "Alexander V. Balatsky"
+      ],
+      "abstract": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits. Geant4/G4CMP simulations follow every carrier from environmental gamma rays to the device face, and a response model converts each trapped charge into Stark, exchange, and charge-state errors of Si MOS and Si/SiGe qubits. A single trapped charge shifts the qubit frequency appreciably from as far as 0.1-1 $μ$m away. As a benchmark we introduce the threshold dose $D_x(\\mathcal{I}_*)$ at which a fraction $x$ of the qubits exceeds an infidelity budget $\\mathcal{I}_*$. It depends on a device only through the area within which one charge exceeds the budget, and has a closed form that can be evaluated for any device, operation, and radiation environment. The infidelity of the worst qubits grows as the third or fourth power of the time since calibration, while the mean grows linearly. One charge causes a correlated error event in a code patch once its damage area covers more data qubits than the code corrects.",
+      "date": "2026-12-24",
+      "abs_url": "https://arxiv.org/abs/2612.40163v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40163v1.pdf",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ]
+    },
+    {
+      "id": "2612.39892v1",
+      "title": "The Andreev Singlet-Triplet Qubit",
+      "authors": [
+        "Markus Plautz",
+        "William Samuelson",
+        "Martin Leijnse",
+        "Jeroen Danon"
+      ],
+      "abstract": "We propose the Andreev singlet-triplet (AST) qubit, in which two quantum dots are connected in series between superconducting leads to form a Josephson junction. As in Andreev spin qubits, the supercurrent through the junction depends on the qubit state. We show that, in the presence of spin-orbit coupling, crossed Andreev reflection via excited dot orbitals gives rise to a phase-dependent effective field that couples the singlet and triplet states. At a fixed phase difference, the AST qubit can be operated as a conventional singlet-triplet qubit, with initialization and readout by Pauli spin blockade and electrically controlled single-qubit gates. First-order protection against slow detuning and phase noise is maintained both at the idle point and during all gate operations. For two-qubit gates, we exploit the electrical tunability of the effective field to selectively couple any pair of qubits sharing a common Josephson junction, regardless of their separation and without changing the superconducting phase biases. The AST qubit thus combines the established operation of singlet-triplet qubits with the long-range connectivity of superconducting circuits.",
+      "date": "2026-12-23",
+      "abs_url": "https://arxiv.org/abs/2612.39892v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.39892v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.supr-con",
+        "quant-ph"
+      ]
+    },
     {
       "id": "2612.37412v1",
       "title": "Readout error and readout-induced leakage for semiconductor spin qubits with a micromagnet",
@@ -947,41 +983,6 @@
       "categories": [
         "cond-mat.mes-hall",
         "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.25852v1",
-      "title": "Light-Hole Spin Qubits in Strained SiGe Lattice-Matched to Ge",
-      "authors": [
-        "Edmondo Valvo",
-        "Davide Costa",
-        "Patrick Del Vecchio",
-        "Stefano Bosco",
-        "Giordano Scappucci",
-        "Maximilian Rimbach-Russ"
-      ],
-      "abstract": "Strained germanium ($\\varepsilon$-Ge) quantum wells on metamorphic SiGe buffers have enabled advanced hole-based spin qubit devices. Alternatively, unstrained Ge with lattice-matched strained silicon-germanium ($\\varepsilon$-SiGe) barriers eliminates the need for metamorphic buffers altogether. The ground state character of both these platforms is predominantly heavy-hole (HH) with a largely anisotropic spin response. We propose and study an alternative heterostructure, lattice-matched to Ge, in which both the SiGe quantum well and barriers are tensile strained, with their composition contrast providing the band offset for confinement and the tensile strain stabilizing a light-hole (LH) ground state. We show large spin-orbit coupling (SOC), both linear and cubic, along with a significantly more isotropic spin response compared to strained HH qubits. We also study the decoherence properties of the proposed device, showing an appreciable gain in the quality factor compared to their HH counterparts. Finally, we propose a bilayer heterostructure that allows for electrical switching between HH and LH ground state character.",
-      "date": "2026-08-26",
-      "abs_url": "https://arxiv.org/abs/2608.25852v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.25852v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.21542v1",
-      "title": "Noise-Robust Spin-Orbit Qubit in Germanium Holes via p-Orbital Encoding",
-      "authors": [
-        "Yasuo Oda",
-        "Jason P. Kestner"
-      ],
-      "abstract": "Germanium hole spin qubits are a leading platform for semiconductor quantum computation due to their strong spin-orbit coupling, all-electrical operability, and absence of valley degeneracy. A central obstacle is charge noise, which couples to the qubit through the same spin-orbit interaction that enables fast electrical control. In this work, we propose a new operational mode of a three-hole quantum dot in a planar Ge/SiGe heterostructure, modeled within a four-band Luttinger-Kohn--Bir-Pikus framework: a spin-$p$-orbital (SpO) qubit encoded in the $p$-shell of the topmost hole. We characterize charge noise sweet spots in the parameter space of electrostatic confinement and magnetic field, and estimate that relaxation rates of the SpO qubit are comparable to those of spin qubits hosted in single holes. We then design and optimize an all-electrical Landau-Zener state-transfer protocol that induces logical qubit state transitions without microwave driving, and we show that the quadrupole-quadrupole Coulomb interaction between neighboring dots enables fast two-qubit entangling gates operated by adiabatic shuttling.",
-      "date": "2026-08-21",
-      "abs_url": "https://arxiv.org/abs/2608.21542v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.21542v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall"
       ]
     }
   ]
