@@ -1,7 +1,31 @@
 {
-  "generated_at": "2026-12-28T18:40:57.131172Z",
+  "generated_at": "2026-12-30T16:07:44.759443Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.43381v1",
+      "title": "In situ probe of global magnetic field noise in cryogenic environments using a highly coherent spin qubit in silicon",
+      "authors": [
+        "Hyoju Hwang",
+        "Shinwoo Lee",
+        "Hanseo Sohn",
+        "Hyeongyu Jang",
+        "Jaemin Park",
+        "Changgyu Mun",
+        "Changmin Hwang",
+        "Lucas E. A. Stehouwer",
+        "Davide Degli Esposti",
+        "Giordano Scappucci",
+        "Dohun Kim"
+      ],
+      "abstract": "Distinguishing global magnetic-field noise from device-intrinsic noise is essential for understanding coherence limitations in semiconductor spin qubits. Here, two spin qubits with distinct decoherence characteristics, including a highly coherent qubit, are used to investigate the impact of global magnetic-field noise by comparing persistent and driven operation of a superconducting magnet. Analysis of qubit coherence, resonance-frequency noise spectra, and interqubit correlations reveals strongly correlated qubit-frequency fluctuations associated with global magnetic-field noise during driven operation. At an applied magnetic field of 0.44 T, the measured current fluctuations from the magnet power supply limit $T_2^*$ to approximately 2 $μ$s, while Bayesian frequency feedback restores qubit coherence to 58% of its persistent-mode reference value. These results quantitatively assess the coherence limitations imposed by magnet-current instability and demonstrate active frequency feedback as a compensation strategy to mitigate the resulting coherence degradation.",
+      "date": "2026-12-27",
+      "abs_url": "https://arxiv.org/abs/2612.43381v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.43381v1.pdf",
+      "categories": [
+        "quant-ph"
+      ]
+    },
     {
       "id": "2612.40163v1",
       "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
@@ -552,7 +576,7 @@
       ]
     },
     {
-      "id": "2611.11405v1",
+      "id": "2611.11405v2",
       "title": "Industrial RPCVD growth of high-purity 28Si epilayers with 29Si content below 30 ppm for high-fidelity electron spin qubits",
       "authors": [
         "Zhenzhen Kong",
@@ -578,8 +602,8 @@
       ],
       "abstract": "Silicon quantum-dot spin qubits are among the most promising routes to large-scale quantum computation, but the residual 29Si nuclear spins in natural silicon impose a hyperfine dephasing limit that must be overcome by isotopic purification. Here, we report the epitaxial growth of high-purity 28Si on float-zone silicon using an industrial reduced-pressure chemical vapor deposition (RPCVD) system. Secondary-ion mass spectrometry (SIMS) confirms an 28Si isotopic purity of 99.997%, with the 29Si concentration below 30 ppm. Through a systematic vacuum annealing matrix (850-1150 C), combined with atomic force microscopy and SIMS, we investigate the defect-mediated decomposition of the native oxide and the injection of non-equilibrium vacancies. We identify a thermal-budget window below 950 C within which the thin-layer structure of 28Si remains intact. At 1.5 K, magnetotransport measurements reveal a peak Hall mobility of 12,858 cm^2 V^-1 s^-1 and a quantum scattering lifetime of 0.659 ps, corresponding to a single-particle level broadening of 499 micro-eV. A double quantum dot fabricated on this platform exhibits a T2* of 0.62 us, a Hahn-echo coherence time of 28.8 us, and single-qubit gate fidelities of up to 99.9% measured by randomized benchmarking. Our results establish industrial RPCVD as a promising route toward high-coherence, high-fidelity silicon spin qubits.",
       "date": "2026-11-08",
-      "abs_url": "https://arxiv.org/abs/2611.11405v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.11405v1.pdf",
+      "abs_url": "https://arxiv.org/abs/2611.11405v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.11405v2.pdf",
       "categories": [
         "cond-mat.mes-hall",
         "quant-ph"
@@ -795,6 +819,21 @@
       ]
     },
     {
+      "id": "2609.24295v6",
+      "title": "Enhancement of spin-qubit coherence by vacancy aggregation: Cluster-correlation-expansion study of nitrogen-vacancy centers in diamond",
+      "authors": [
+        "Chikara Shinei"
+      ],
+      "abstract": "Annealing a semiconductor makes its vacancies mobile; they aggregate into multi-vacancy complexes that often carry spin. Such centers are a magnetic-noise source for any spin qubit among them, in silicon and silicon carbide as well as in diamond, and they are accordingly blamed for the decoherence of negatively charged nitrogen-vacancy (NV$^-$) centers in irradiated and implanted diamond, with two coherence records credited to removing them. Cluster-correlation-expansion simulations in which the spins outside each cluster keep exchanging spin projections in pairs reproduce the measured Hahn-echo coherence time of NV$^-$ centers in a substitutional-nitrogen bath to within 12%, inside the statistical uncertainty. Driven by published electron-paramagnetic-resonance parameters, the same calculation inverts the attribution. At a fixed paramagnetic spin density a multi-vacancy bath gives a Hahn-echo coherence time 3.0-6.1 times longer than a bath of isolated negative vacancies at 1 ppm, and 2.2-6.5 times longer from 0.01 to 10 ppm. A bath dephases the qubit because its spins exchange spin projections with one another, and two can exchange only if their transition frequencies match. A fine-structure splitting shifts those frequencies. Were every defect on the same crystallographic site, all would shift alike and still match, and the splitting would gain little, a factor 1.2. Real defects occupy symmetry-equivalent sites pointing in different directions, so neighbors land at different frequencies and stop exchanging: a factor 2.3. What governs the coherence time is therefore the fraction of bath pairs sharing a transition frequency, not the size of the zero-field splitting. Vacancy aggregation extends NV$^-$ spin coherence rather than shortening it.",
+      "date": "2026-09-21",
+      "abs_url": "https://arxiv.org/abs/2609.24295v6",
+      "pdf_url": "https://arxiv.org/pdf/2609.24295v6.pdf",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "quant-ph"
+      ]
+    },
+    {
       "id": "2609.20775v1",
       "title": "Coherent and ultra-low-power EDSR with a flopping-mode spin qubit in germanium",
       "authors": [
@@ -944,44 +983,6 @@
       "abs_url": "https://arxiv.org/abs/2609.02792v2",
       "pdf_url": "https://arxiv.org/pdf/2609.02792v2.pdf",
       "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2609.02641v1",
-      "title": "Transversal Gates and Magic State Distillation in an Optimally Synthesized Spin-Qubit Shuttling Bus",
-      "authors": [
-        "Pau Escofet",
-        "Andrii Semenov",
-        "Niall Murphy",
-        "Elena Blokhina",
-        "Carmen G. Almudéver",
-        "Sergi Abadal",
-        "Eduard Alarcón"
-      ],
-      "abstract": "Fault-tolerant quantum computing requires not only reliable logical qubit storage, but also the ability to perform high-fidelity logical operations between error-corrected qubits at scale. While much of the existing literature focuses on optimizing syndrome extraction for a single logical qubit, the co-design of physical architectures that support both robust error correction and efficient logical computation remains an open challenge. In this work, we propose a multi-qubit spin-qubit shuttling bus architecture that addresses both requirements simultaneously. The architecture optimizes the physical qubit layout for syndrome extraction and supports transversal two-qubit logical gates between an arbitrary number of logical qubits, achieving all-to-all logical connectivity through coherent spin shuttling. We further propose an ancilla-sharing scheme that encodes multiple logical qubits within a single logical element, compressing the physical footprint of the processor and improving long-range gate fidelity. Extending the architecture from a one-dimensional bus to a two-dimensional grid of shuttling tracks reduces the inter-qubit distance, yielding consistent improvements in logical error. Finally, we apply the Quantum Reverse Mapping methodology at the logical level to optimize the layout of a \\textit{15-to-1} magic state distillation circuit, demonstrating how the transversal capabilities of the proposed architecture can be leveraged for universal fault-tolerant computation. Taken together, these results establish a principled co-design framework that bridges the physical, error-correction, and logical computation layers of the quantum stack, and demonstrate that spin-qubit shuttling architectures are a viable and flexible substrate for scalable fault-tolerant quantum computation.",
-      "date": "2026-09-02",
-      "abs_url": "https://arxiv.org/abs/2609.02641v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.02641v1.pdf",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2608.25914v1",
-      "title": "Switchable heavy-hole/light-hole spin qubit",
-      "authors": [
-        "Zoltán György",
-        "Dmitry Miserev",
-        "Jelena Klinovaja",
-        "Daniel Loss"
-      ],
-      "abstract": "Compressively strained Ge quantum wells in planar SiGe/Ge heterostructures are the state-of-the-art platform for hole spin qubits. While they exhibit robust coherence times, they possess weak intrinsic spin-orbit interaction (SOI) due to the heavy-hole (HH) character of the wavefunction. Recently, light-hole (LH) qubits were proposed in GeSn/Ge heterostructures, offering strong, intrinsic, linear-in-momentum SOI. In this work, we propose a switchable HH-LH spin qubit in a bilayer Ge heterostructure with SiGeSn barriers, combining the advantages of HH and LH devices. The character of the qubit can be changed by shuttling from an LH well to an HH well, which also enables fast, hopping-based single-qubit rotations. Additionally, we observe an HH-LH resonance introduced by the in-plane confinement, resulting in $g$-factor peaks and first-order charge noise sweet spots. Our calculations reveal a sweet spot with Rabi frequencies on the order of 100 MHz, comparable to the LH regime, but with a more than tenfold increase in coherence time, on the order of 100 $μ$s.",
-      "date": "2026-08-26",
-      "abs_url": "https://arxiv.org/abs/2608.25914v1",
-      "pdf_url": "https://arxiv.org/pdf/2608.25914v1.pdf",
-      "categories": [
-        "cond-mat.mes-hall",
         "quant-ph"
       ]
     }
