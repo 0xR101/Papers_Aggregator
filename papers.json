@@ -1,7 +1,47 @@
 {
-  "generated_at": "2026-12-30T16:07:44.759443Z",
+  "generated_at": "2026-12-31T16:01:25.643598Z",
   "total": 50,
   "papers": [
+    {
+      "id": "2612.48293v1",
+      "title": "Optimal dynamical decoupling of a quantum-dot qubit from a phonon bath",
+      "authors": [
+        "D. Stefanatos",
+        "E. Paspalakis"
+      ],
+      "abstract": "We consider a qubit encoded in the ground and exciton states of a spherical GaAs/InGaAs quantum dot coupled to a phonon bath and for the corresponding spectral density function, which is a cubic function of frequency with Gaussian cutoff, we optimize the locations of $π$-pulses in a dynamical decoupling sequence. We obtain optimality conditions for the timings, which can be solved numerically, and demonstrate that the optimized sequence surpasses Uhrig dynamical decoupling, which does not take into consideration the specific noise spectrum. The present work is expected to be useful for quantum technology applications involving quantum dots, where extending the life of qubits in the presence of decoherence is of utmost importance.",
+      "date": "2026-12-30",
+      "abs_url": "https://arxiv.org/abs/2612.48293v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48293v1.pdf",
+      "categories": [
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ]
+    },
+    {
+      "id": "2612.47878v1",
+      "title": "Gate Compilation as a Circuit-Level Spectral Filter for Detuning Noise in a Silicon Spin Qubit",
+      "authors": [
+        "Yi-Chao Liu",
+        "Wen-Long Lu",
+        "Run-Ze Zhang",
+        "Jia-Min Kang",
+        "You-Jia Wang",
+        "Di Liu",
+        "Wen-Long Ma",
+        "Gang Cao",
+        "Hai-Ou Li",
+        "Bao-Chuan Wang",
+        "Guo-Ping Guo"
+      ],
+      "abstract": "Slow qubit-frequency fluctuations are a major limitation on gate fidelity in solid-state qubits. Dynamical decoupling and pulse shaping are widely used to suppress detuning errors, whereas native-gate compilation in quantum circuits is usually treated as a neutral translation layer. Here, we show theoretically and experimentally that compilation itself acts as a circuit-level spectral filter that can suppress, transmit, or even amplify low-frequency detuning errors. To quantify this filtering independently of any specific circuit, we average over random Clifford sequences, deriving a closed-form filter function for unequal-duration compilations and a criterion that determines which compilations suppress first-order low-frequency errors. Direct frequency-resolved measurements on five Clifford compilations built from the same calibrated $π/2$ pulse in a Si/SiGe single-spin qubit agree quantitatively with parameter-free predictions. Moreover, since standard and interleaved randomized benchmarking rely on the same underlying random Clifford sequences, this filtering produces large compilation-dependent differences in their measured error rates. Native-gate compilation thus provides a quantitatively predictable circuit-level filter that can be matched to a qubit's noise spectrum and is essential for interpreting single-qubit benchmarks.",
+      "date": "2026-12-30",
+      "abs_url": "https://arxiv.org/abs/2612.47878v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47878v1.pdf",
+      "categories": [
+        "quant-ph"
+      ]
+    },
     {
       "id": "2612.43381v1",
       "title": "In situ probe of global magnetic field noise in cryogenic environments using a highly coherent spin qubit in silicon",
@@ -27,17 +67,17 @@
       ]
     },
     {
-      "id": "2612.40163v1",
+      "id": "2612.40163v2",
       "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
       "authors": [
         "Zackary White",
         "Evan Wilson",
         "Alexander V. Balatsky"
       ],
-      "abstract": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits. Geant4/G4CMP simulations follow every carrier from environmental gamma rays to the device face, and a response model converts each trapped charge into Stark, exchange, and charge-state errors of Si MOS and Si/SiGe qubits. A single trapped charge shifts the qubit frequency appreciably from as far as 0.1-1 $μ$m away. As a benchmark we introduce the threshold dose $D_x(\\mathcal{I}_*)$ at which a fraction $x$ of the qubits exceeds an infidelity budget $\\mathcal{I}_*$. It depends on a device only through the area within which one charge exceeds the budget, and has a closed form that can be evaluated for any device, operation, and radiation environment. The infidelity of the worst qubits grows as the third or fourth power of the time since calibration, while the mean grows linearly. One charge causes a correlated error event in a code patch once its damage area covers more data qubits than the code corrects.",
+      "abstract": "Ionizing radiation generates electrons and holes in a silicon substrate. Carriers trapped near a quantum dot can shift the resonance frequency of a spin qubit long after the initial radiation event. We use Geant4 and G4CMP to calculate the spatial distribution of carriers reaching the device surface and investigate how trapped charge affects the resonance frequency, exchange coupling, and charge stability in \\SiMOS{} and \\SiGe{} devices. At a constant dose rate, the mean infidelity initially increases linearly with time. In the dilute, far-field regime, the upper quantiles of the infidelity distribution grow approximately as $t^3$ in \\SiMOS{} and $t^4$ in \\SiGe{}. We define the threshold dose as the absorbed dose at which a given fraction of qubits exceeds a specified infidelity. The threshold dose provides a benchmark for comparing the susceptibility of spin-qubit devices to radiation-induced trapped charge. We demonstrate its use by characterizing single qubits, exchange gates, and surface-code patches in \\SiMOS{} and \\SiGe{} reference devices.",
       "date": "2026-12-24",
-      "abs_url": "https://arxiv.org/abs/2612.40163v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.40163v1.pdf",
+      "abs_url": "https://arxiv.org/abs/2612.40163v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.40163v2.pdf",
       "categories": [
         "quant-ph",
         "cond-mat.mes-hall"
@@ -948,40 +988,6 @@
       "date": "2026-09-11",
       "abs_url": "https://arxiv.org/abs/2609.13022v2",
       "pdf_url": "https://arxiv.org/pdf/2609.13022v2.pdf",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2609.07210v1",
-      "title": "From NISQ to Fault-Tolerance: Applications and Algorithmic Benchmarks for Spin Qubits",
-      "authors": [
-        "Frederik Lohof",
-        "Florian Ginzel",
-        "Wolfgang Lechner"
-      ],
-      "abstract": "Motivated by recent breakthroughs in the development of spin-based quantum processing units based on exchange-only (EO) spin qubits, we provide a roadmap for the implementation of quantum algorithms on the EO platform, ranging from the NISQ to the fault-tolerant era. To provide an algorithm-driven perspective on the scaling of quantum chips, we consider a range of applications targeting different stages of hardware maturity and formulate requirements for a successful realization. We show that the compilation method Parity Twine perfectly complements the hardware's capabilities to perform tasks such as the quantum Fourier transform or QAOA. Furthermore, we describe an error detection technique native to Parity Twine, which EO qubits can leverage in a unique and advantageous way to improve algorithm performance. Finally, since both near-term algorithmic benchmarks and a long-term perspective can be found in digital quantum simulation, we specifically discuss the fermionic fast Fourier transform and the simulation of Fermi-Hubbard models. The latter is explicitly discussed in the context of quantum error correction and a partially fault-tolerant realization. By providing detailed resource estimates and identifying scaling bottlenecks on each level, our work offers a quantitative perspective on EO-based quantum computing and will inform future hardware design choices.",
-      "date": "2026-09-07",
-      "abs_url": "https://arxiv.org/abs/2609.07210v1",
-      "pdf_url": "https://arxiv.org/pdf/2609.07210v1.pdf",
-      "categories": [
-        "quant-ph"
-      ]
-    },
-    {
-      "id": "2609.02792v2",
-      "title": "Phonon-limited detection thresholds for genetically encoded fluorescent-protein spin-qubit relaxometry of neural radicals",
-      "authors": [
-        "Parul Raghuvanshi",
-        "Sagnik Ganguly",
-        "Sharika E",
-        "Mohana Priya T.",
-        "Vishvendra S. Poonia"
-      ],
-      "abstract": "The demonstration that enhanced yellow fluorescent protein hosts an optically addressable spin-1 qubit in its metastable triplet state raises the prospect of genetically encoded quantum sensing at molecular length scales. We develop a detection-limit theory for using this fluorescent-protein spin qubit (FPSQ) to sense paramagnetic neural signaling radicals by spin relaxometry. We derive the transition-resolved Redfield relaxation matrix of the zero-field-split triplet coupled to a diffusing radical bath, establish the regime in which it collapses to a single exponential, and validate it against Lindblad simulations and nitrogen-vacancy benchmarks. Propagating the effects of photon shot noise, photobleaching-grounded photon budget, and finite measurement bandwidth, we find that the native room-temperature sensor falls short of physiological sensitivity by six to eight orders of magnitude with the bottleneck being the phonon-limited intrinsic $\\Tone$. Analyzing the underlying direct and two-phonon Raman processes, we show that room-temperature relaxation is Raman-dominated by $\\sim\\!720\\!:\\!1$ and that, because the Raman coefficient scales as $v^{-10}$ with sound velocity, a $\\sim\\!2\\times$ stiffening of the chromophore environment recovers $\\Tone\\sim\\SI{100}{\\micro\\second}$, sufficient for micromolar sensing. Nanomolar sensing is obstructed by a direct-process ceiling of \\SI{79}{\\micro\\second} that vibronic decoupling alone cannot breach. We obtain quantitative design rules, identify photon yield as a co-equal bottleneck, and propose a frequency-resolved protocol for chemical specificity.",
-      "date": "2026-09-02",
-      "abs_url": "https://arxiv.org/abs/2609.02792v2",
-      "pdf_url": "https://arxiv.org/pdf/2609.02792v2.pdf",
       "categories": [
         "quant-ph"
       ]
